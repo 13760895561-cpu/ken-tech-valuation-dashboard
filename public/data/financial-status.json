@@ -1,13 +1,15 @@
 {
-  "checkedAt": "2026-12-11T12:08:07.942Z",
+  "checkedAt": "2026-12-12T12:25:18.094Z",
   "mode": "latest-complete-annual-report",
   "sourcePolicy": "官方财报链接为证据基准，AKShare/东方财富仅用于结构化提取；核心财务字段校验失败则保留最近核验值；员工数首次采用有效候选值形成基线，后续自动更新锁定沿用。",
   "companyCount": 61,
-  "acceptedCount": 56,
-  "changedCount": 0,
+  "acceptedCount": 57,
+  "changedCount": 1,
   "unchangedAcceptedCount": 56,
-  "retainedLastGoodCount": 5,
-  "changedIds": [],
+  "retainedLastGoodCount": 4,
+  "changedIds": [
+    "CIEN"
+  ],
   "failed": [
     {
       "id": "AVGO",
@@ -25,11 +27,6 @@
       "reason": "本次自动抓取失败，继续保留最近核验值：official report period mismatch: SEC 2025-10-31 vs structured 2026-10-31"
     },
     {
-      "id": "CIEN",
-      "name": "Ciena",
-      "reason": "本次自动抓取失败，继续保留最近核验值：official report period mismatch: SEC 2025-11-01 vs structured 2026-10-31"
-    },
-    {
       "id": "ANET",
       "name": "Arista Networks",
       "reason": "本次自动抓取未形成新候选，继续保留最近核验值"
@@ -37,29 +34,29 @@
   ],
   "warnings": [],
   "reportDateMin": "2025-10-31",
-  "reportDateMax": "2026-09-03",
+  "reportDateMax": "2026-10-31",
   "upstreamStatus": {
     "status": "ok_with_financial_fallback",
     "mode_requested": "financial_only",
-    "attempted_at": "2026-12-11T20:03:45+08:00",
+    "attempted_at": "2026-12-12T20:20:20+08:00",
     "failure_stage": "",
     "reason": "",
     "retained_snapshot_as_of": "",
     "retained_snapshot_generated_at": "",
     "live_quote_success_count": 61,
-    "quote_date_min": "2026-12-10",
+    "quote_date_min": "2026-12-11",
     "quote_date_max": "2026-12-11",
-    "fx_date": "2026-12-10",
+    "fx_date": "2026-12-11",
     "financial_refresh_meta": {
       "mode": "financial_only",
       "automatic": true,
       "attempted_count": 61,
-      "refreshed_count": 56,
+      "refreshed_count": 57,
       "reused_quick_count": 0,
-      "fallback_count": 5,
+      "fallback_count": 4,
       "failed_count": 0,
-      "warning_count": 5,
-      "latest_report_date": "2026-09-03",
+      "warning_count": 4,
+      "latest_report_date": "2026-10-31",
       "status": "partial_fallback"
     },
     "fallback_used": true
