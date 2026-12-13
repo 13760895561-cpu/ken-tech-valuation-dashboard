@@ -1,15 +1,13 @@
 {
-  "checkedAt": "2026-12-12T12:25:18.094Z",
+  "checkedAt": "2026-12-13T10:04:32.297Z",
   "mode": "latest-complete-annual-report",
   "sourcePolicy": "官方财报链接为证据基准，AKShare/东方财富仅用于结构化提取；核心财务字段校验失败则保留最近核验值；员工数首次采用有效候选值形成基线，后续自动更新锁定沿用。",
   "companyCount": 61,
   "acceptedCount": 57,
-  "changedCount": 1,
-  "unchangedAcceptedCount": 56,
+  "changedCount": 0,
+  "unchangedAcceptedCount": 57,
   "retainedLastGoodCount": 4,
-  "changedIds": [
-    "CIEN"
-  ],
+  "changedIds": [],
   "failed": [
     {
       "id": "AVGO",
@@ -38,7 +36,7 @@
   "upstreamStatus": {
     "status": "ok_with_financial_fallback",
     "mode_requested": "financial_only",
-    "attempted_at": "2026-12-12T20:20:20+08:00",
+    "attempted_at": "2026-12-13T18:00:06+08:00",
     "failure_stage": "",
     "reason": "",
     "retained_snapshot_as_of": "",
