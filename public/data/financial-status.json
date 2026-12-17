@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T10:17:12.668Z",
+  "checkedAt": "2026-12-17T03:22:25.876Z",
   "mode": "latest-complete-annual-report",
   "sourcePolicy": "官方财报链接为证据基准，AKShare/东方财富仅用于结构化提取；核心财务字段校验失败则保留最近核验值；员工数首次采用有效候选值形成基线，后续自动更新锁定沿用。",
   "companyCount": 61,
@@ -12,7 +12,7 @@
     {
       "id": "AVGO",
       "name": "博通",
-      "reason": "本次自动抓取失败，继续保留最近核验值：official report period mismatch: SEC 2025-11-02 vs structured 2026-11-01"
+      "reason": "debt_local_100m 相对最近核验值出现数量级异常"
     },
     {
       "id": "ADBE",
@@ -31,25 +31,25 @@
   "upstreamStatus": {
     "status": "ok_with_financial_fallback",
     "mode_requested": "financial_only",
-    "attempted_at": "2026-12-16T18:12:53+08:00",
+    "attempted_at": "2026-12-17T11:17:42+08:00",
     "failure_stage": "",
     "reason": "",
     "retained_snapshot_as_of": "",
     "retained_snapshot_generated_at": "",
     "live_quote_success_count": 61,
-    "quote_date_min": "2026-12-15",
+    "quote_date_min": "2026-12-16",
     "quote_date_max": "2026-12-16",
-    "fx_date": "2026-12-15",
+    "fx_date": "2026-12-16",
     "financial_refresh_meta": {
       "mode": "financial_only",
       "automatic": true,
       "attempted_count": 61,
-      "refreshed_count": 58,
+      "refreshed_count": 59,
       "reused_quick_count": 0,
-      "fallback_count": 3,
+      "fallback_count": 2,
       "failed_count": 0,
-      "warning_count": 3,
-      "latest_report_date": "2026-10-31",
+      "warning_count": 2,
+      "latest_report_date": "2026-11-01",
       "status": "partial_fallback"
     },
     "fallback_used": true
